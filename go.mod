@@ -3,7 +3,7 @@ module github.com/Printmaster-Org/printmaster-agent-cleanup
 go 1.27.3
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	golang.org/x/sys v0.49.0
 )
 
